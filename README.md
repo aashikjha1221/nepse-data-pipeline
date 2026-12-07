@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 Nepse-Sight: NEPSE Real-Time Data Pipeline
 
 > **Course:** Knowledge Discovery and Data Science (BSIT-375) — Week 8 Final Project  
@@ -263,3 +264,6 @@ This project was built as part of the BSIT-375 Knowledge Discovery and Data Scie
 ---
 
 *For questions about setup or architecture, refer to `INSTRUCTIONS.docx` included in the repository.*
+=======
+# nepse-data-pipeline
+>>>>>>> ae2768f2bc5a1061e2e1ea1725887f5bb37620b7
